@@ -2,9 +2,7 @@
 
 # Hi, I'm Pamod Dhananjana 👋
 
-### Full-Stack Developer · Android Developer · System Developer
-
-**HD in Computing and Software Engineering** ✅ &nbsp;|&nbsp; **BSc (Hons) Data Science** 📊 *(in progress)*
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%F0%9F%8C%90;Android+Developer+%F0%9F%93%B1;System+Developer+%F0%9F%92%BB;HD+in+Computing+and+Software+Engineering+%E2%9C%85;BSc+(Hons)+Data+Science+%E2%80%94+in+progress+%F0%9F%93%8A)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-my--portfolio--seven--teal--90.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-seven-teal-90.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pamod%20Dhananjana-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pamod-dhananjana-4799943a7)
