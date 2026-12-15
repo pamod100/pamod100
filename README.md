@@ -1,9 +1,10 @@
-<!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pamod%20Dhananjana&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20Science%20Student%20%7C%20QA%20%26%20Security-minded%20Builder&descSize=16&descAlignY=60" alt="Pamod Dhananjana banner" />
+# Hi, I'm Pamod Dhananjana 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+%7C+Android+%7C+C%2B%2B+%7C+SQL;HD+in+Software+Engineering+%E2%9C%85;BSc+(Hons)+Data+Science+%E2%80%94+in+progress+%F0%9F%93%8A;Building+real-world+solutions+in+2027+%F0%9F%9A%80)](https://git.io/typing-svg)
+### Full-Stack Developer · Android Developer · System Developer
+
+**HD in Computing and Software Engineering** ✅ &nbsp;|&nbsp; **BSc (Hons) Data Science** 📊 *(in progress)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-my--portfolio--seven--teal--90.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-seven-teal-90.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pamod%20Dhananjana-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pamod-dhananjana-4799943a7)
@@ -15,7 +16,7 @@
 
 ## 👋 About Me
 
-I'm an **HD-qualified Software Engineering graduate** from ICBT Campus (Cardiff Metropolitan University), now pursuing a **BSc (Hons) in Data Science**. I've shipped **seven real-world projects** across REST APIs, SOA platforms, marketplaces, healthcare systems and native Android apps, with a strong habit of **testing, securing and cleaning up** what I build.
+I'm a **Full-Stack, Android and System Developer**. I completed my **Higher Diploma (HD) in Computing and Software Engineering** at ICBT Campus (Cardiff Metropolitan University) and I'm now studying for a **BSc (Hons) in Data Science**. I've shipped **seven real-world projects** across REST APIs, SOA platforms, marketplaces, healthcare systems and native Android apps, with a strong habit of **testing, securing and cleaning up** what I build.
 
 - 🎓 **Now (2027):** BSc (Hons) Data Science, ICBT Campus / Cardiff Met
 - 🏗️ **Strengths:** Full-stack web, native Android, C++ systems programming, relational database design
@@ -118,7 +119,5 @@ I'm open to internships, collaborations and interesting projects. Feel free to r
 <div align="center">
 
 📧 **pamoddananjana487@gmail.com** · 🌐 [Portfolio](https://my-portfolio-seven-teal-90.vercel.app) · 💼 [LinkedIn](https://linkedin.com/in/pamod-dhananjana-4799943a7)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
 
 </div>
